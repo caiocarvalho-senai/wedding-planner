@@ -1,0 +1,173 @@
+/* Paleta de cores baseada na imagem */
+:root {
+    --primary-color: #ffc2b3;
+    /* Pêssego claro */
+    --secondary-color: #ff7f7f;
+    /* Rosa suave */
+    --light-bg-color: #fffaf0;
+    /* Fundo creme/pêssego muito claro */
+    --dark-bg-color: #4a4a4a;
+    /* Texto escuro */
+    --card-bg-light: #fff0e6;
+    /* Cor de fundo dos cards claros */
+    --card-bg-dark: #ffe6f0;
+    /* Cor de fundo dos cards escuros */
+    --text-color: #4a4a4a;
+    /* Cor do texto principal */
+    --border-color: #f0e6e6;
+    /* Borda suave */
+    --success-color: #8fbc8f;
+    /* Verde para sucesso */
+    --danger-color: #cd5c5c;
+    /* Vermelho para perigo */
+}
+
+body {
+    background-color: var(--light-bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--primary-color) !important;
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+.navbar-brand,
+.nav-link {
+    color: white !important;
+    font-weight: 600;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+/* Título principal e descrição */
+.jumbotron {
+    background: linear-gradient(#ffc2b3, rgba(255, 51, 0, 0.644)), url(../image.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 4rem 2rem;
+    margin-bottom: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.jumbotron h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.jumbotron p {
+    font-size: 1.2rem;
+}
+
+/* Estilo para cards do dashboard */
+.card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.card.bg-primary {
+    background-color: var(--card-bg-light) !important;
+    color: var(--text-color) !important;
+}
+
+.card.bg-success {
+    background-color: var(--card-bg-dark) !important;
+    color: var(--text-color) !important;
+}
+
+.card.bg-warning,
+.card.bg-info {
+    background-color: var(--card-bg-light) !important;
+    color: var(--text-color) !important;
+}
+
+/* Estilo para formulários */
+.form-control {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-success {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+    border-radius: 8px;
+}
+
+.btn-success:hover {
+    background-color: darken(var(--success-color), 10%);
+    border-color: darken(var(--success-color), 10%);
+}
+
+.btn-danger {
+    background-color: var(--danger-color);
+    border-color: var(--danger-color);
+    border-radius: 8px;
+}
+
+.btn-danger:hover {
+    background-color: darken(var(--danger-color), 10%);
+    border-color: darken(var(--danger-color), 10%);
+}
+
+/* Estilo para listas */
+.list-group-item {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.list-group-item-success {
+    background-color: var(--light-bg-color);
+}
+
+/* Estilo para tabelas */
+.table {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.table th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(255, 240, 230, 0.5);
+}
+
+/* Outros estilos */
+footer {
+    background-color: var(--card-bg-light);
+    border-top: 1px solid var(--border-color);
+    color: var(--text-color);
+}
